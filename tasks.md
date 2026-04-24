@@ -34,3 +34,18 @@
 ## 阶段 6: 性能优化与工程落地（书第 11-12 章）
 - [ ] Session 6.1: 现代优化算法 (Adam 等)
 - [ ] Session 6.2: 多 GPU 分布式训练与异步计算
+
+## 阶段 7: 计算机视觉高级应用（书第 13 章后半部分）
+- [ ] Session 7.1: 目标检测基础与边界框 (Bounding Box)
+- [ ] Session 7.2: 锚框与多尺度目标检测 (SSD/R-CNN 思想)
+- [ ] Session 7.3: 语义分割与全卷积网络 (FCN)
+- [ ] Session 7.4: 风格迁移 (Style Transfer)
+
+## 阶段 8: 自然语言处理预训练与微调（书第 14-15 章）
+- [ ] Session 8.1: 词嵌入进阶 (Word2Vec/GloVe 机制)
+- [ ] Session 8.2: BERT 预训练模型深度解析
+- [ ] Session 8.3: 针对下游任务微调 BERT (情感分析与自然语言推断)
+
+## 阶段 9: 模型工程化部署与扩展 (工程外延)
+- [ ] Session 9.1: 模型导出 (TorchScript / ONNX)
+- [ ] Session 9.2: 使用 Java/C++ 后端加载与推理模型 (模型上线)

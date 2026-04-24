@@ -1,0 +1,20 @@
+# Ignore large files and datasets
+*.pdf
+data/
+datasets/
+models/
+*.pt
+*.pth
+*.onnx
+
+# Ignore python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore IDE files
+.idea/
+.vscode/
+
+# Ignore Jupyter
+.ipynb_checkpoints/
