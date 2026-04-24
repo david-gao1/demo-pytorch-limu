@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+tqdm
+requests
+pillow
+jupyter
+ipykernel
+pypdf
+torch
+torchvision
+torchaudio
