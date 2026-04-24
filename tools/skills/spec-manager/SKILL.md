@@ -21,6 +21,8 @@ description: 当用户需要讨论需求、将需求落地到文件（如 spec.m
 
 ### 2. 强制的文档结构规范
 在向这些文档写入内容时，必须遵循以下结构（以阶段需求为例）：
+- **模块化解耦 (Modularization)**: 严格遵循单一职责原则（SRP）。阶段主需求文件（如 `docs/phase1_requirements.md`）仅作为**索引中心**和定义全局红线，其内部的具体 Session/Task 需求必须单独拆分为独立的子 Spec 文件。
+- **语义化命名 (Semantic Naming)**: 所有的 Req 文件命名必须能够直接表达其做的事情，格式应为 `<序号>_<核心业务>_req.md`。禁止使用无意义的 `session_1_1_req.md`，应当命名为 `1.1_tensor_and_autograd_req.md`，以降低开发者的认知负荷。
 - **目标 (Objective)**: 一句话说明要解决什么问题。
 - **概念映射 (Mental Model)**: 如果是学习类项目，必须将新概念映射为用户熟悉的领域知识（如将深度学习映射为 Java 架构概念）。
 - **交付物 (Deliverables)**: 明确输出哪些文件（如 `src/...` 的脚本，`docs/...` 的日志）。
